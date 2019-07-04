@@ -7,6 +7,11 @@ After running "python Functional_profiling_class_wise_GUI.py", you see the follo
 
 # Important notes: 
 * This version is tested only on enhance eNKI data. 
-* Main_Sample_info_table_CSV_full_path: This is a csv file that has subjects' Ids, and sex, age information, in addition to other columns containing values for all the other confounders and the behavioural measures of interest. 
+* Main_Sample_info_table_CSV_full_path: This is the path to a csv file that has subjects' Ids, and sex, age information, in addition to other columns containing values for all the other confounders and the behavioural measures of interest. 
 * `In addition: I have defined a custom columns for excluding subjects, according to the diagnosis table. `
 `The exclusion is either 'loose' or 'restrict', depending on excluding participants based on only current or also previous psychiatric episodes (such as depression, ...) and/or drug consumption, respectively. `
+* Other_important_variable: refers to the name of a column in the "Main_Sample_info_table", which refers to the variable that is available for all participants under study. Examples of such variable can be a column of QC, where all participants with acceptable MR-images are coded as "1" and the row is empty for the participants that need to be excluded. 
+* Confounders_txt_file: This is the path to the text-file that lists names of all confounding variables.
+These variables are then selected from the table and the associations are always corrected for these variables. 
+! each line is a separate variable name. 
+*
