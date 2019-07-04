@@ -28,5 +28,4 @@ _**Recommended: 0.05**_
 * n_boot: number of bootstrap samples to generate the CI. 
 * OUTPUT_type: Figure Or csv
 * percent_top_corr: How many top correlating behavioural scores shall be presented in the results. 
-_**eg.: 25 **_
-* 
+_**eg.: 25**_
