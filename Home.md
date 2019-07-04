@@ -12,7 +12,7 @@ After running "python Functional_profiling_class_wise_GUI.py", you see the follo
 `The exclusion is either 'loose' or 'restrict', depending on excluding participants based on only current or also previous psychiatric episodes (such as depression, ...) and/or drug consumption, respectively. `
 * Other_important_variable: refers to the name of a column in the "Main_Sample_info_table", which refers to the variable that is available for all participants under study. Examples of such variable can be a column of QC, where all participants with acceptable MR-images are coded as "1" and the row is empty for the participants that need to be excluded. 
 * Confounders_txt_file: This is the path to the text-file that lists names of all confounding variables.
-These variables are then selected from the table and the associations are always corrected for these variables. 
+These variables are then selected from the table and the associations are always corrected for these variables. _each line is a separate variable name_
 * Diagnosis Criteria: as mentioned above this is the name of column: loos or strict. If you do not have this column in your data leave this empty. 
 * subsampling_scripts_base_dir: this is a temporary field, referring to the location of the "Mod_01_binning_shahrzad.py". 
 * gender and age column names: Here it explicitly asks for the name of the columns, from your table, referring to gender and age of participants. This is needed, as the program "Mod_01_binning_shahrzad.py" tries to generate splits of your data that are age and sex matched. 
