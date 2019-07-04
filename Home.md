@@ -13,5 +13,5 @@ After running "python Functional_profiling_class_wise_GUI.py", you see the follo
 * Other_important_variable: refers to the name of a column in the "Main_Sample_info_table", which refers to the variable that is available for all participants under study. Examples of such variable can be a column of QC, where all participants with acceptable MR-images are coded as "1" and the row is empty for the participants that need to be excluded. 
 * Confounders_txt_file: This is the path to the text-file that lists names of all confounding variables.
 These variables are then selected from the table and the associations are always corrected for these variables. 
- _each line is a separate variable name. _
+_each line is a separate variable name. _
 *
