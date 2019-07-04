@@ -16,3 +16,4 @@ These variables are then selected from the table and the associations are always
 * Diagnosis Criteria: as mentioned above this is the name of column: loos or strict. If you do not have this column in your data leave this empty. 
 * subsampling_scripts_base_dir: this is a temporary field, referring to the location of the "Mod_01_binning_shahrzad.py". 
 * gender and age column names: Here it explicitly asks for the name of the columns, from your table, referring to gender and age of participants. This is needed, as the program "Mod_01_binning_shahrzad.py" tries to generate splits of your data that are age and sex matched. 
+* ROI_full_path: Path to a text file that contains in each line full path of the ROI, for which behavioural profiling is desired. 
