@@ -15,3 +15,4 @@ After running "python Functional_profiling_class_wise_GUI.py", you see the follo
 These variables are then selected from the table and the associations are always corrected for these variables. 
 * Diagnosis Criteria: as mentioned above this is the name of column: loos or strict. If you do not have this column in your data leave this empty. 
 * subsampling_scripts_base_dir: this is a temporary field, referring to the location of the "Mod_01_binning_shahrzad.py". 
+* gender and age column names: Here it explicitly asks for the name of the columns, from your table, referring to gender and age of participants. This is needed, as the program "Mod_01_binning_shahrzad.py" tries to generate splits of your data that are age and sex matched. 
