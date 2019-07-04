@@ -17,3 +17,7 @@ These variables are then selected from the table and the associations are always
 * subsampling_scripts_base_dir: this is a temporary field, referring to the location of the "Mod_01_binning_shahrzad.py". 
 * gender and age column names: Here it explicitly asks for the name of the columns, from your table, referring to gender and age of participants. This is needed, as the program "Mod_01_binning_shahrzad.py" tries to generate splits of your data that are age and sex matched. 
 * ROI_full_path: Path to a text file that contains in each line full path of the ROI, for which behavioural profiling is desired. 
+* what_to_extract: How to summarise gray matter volume of each ROI. mean or median. 
+* num_parallel_jobs: how many jobs (ROIs) do you want to run in parallel. 
+* Image_top_DIR: this is the main imaging directory, which contains for each participant a folder with preprocessed T1-weighted MRI. The preprocessing is done using CAT12.5. 
+* Cog_list_for_profiling: This is the path to a text file, with names of the cognitive tests and behavioural measures from the "Main_Sample_info_table". _each line is a separate variable name_
