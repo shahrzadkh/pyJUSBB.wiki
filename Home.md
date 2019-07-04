@@ -21,6 +21,12 @@ These variables are then selected from the table and the associations are always
 * num_parallel_jobs: how many jobs (ROIs) do you want to run in parallel. 
 * Image_top_DIR: this is the main imaging directory, which contains for each participant a folder with preprocessed T1-weighted MRI. The preprocessing is done using CAT12.5. 
 * Cog_list_for_profiling: This is the path to a text file, with names of the cognitive tests and behavioural measures from the "Main_Sample_info_table". _each line is a separate variable name_
-* correlation_method: the choice is either: 'pearson' or 'spearman' or 'sPartial' (i.e. spearman partial) or 'linear_regression'. _**Recommended: 'spearman' or 'sPartial'**_
+* correlation_method: the choice is either: 'pearson' or 'spearman' or 'sPartial' (i.e. spearman partial) or 'linear_regression'. 
+_**Recommended: 'spearman' or 'sPartial'**_
 * alpha: the alpha value for generation of confidence interval (CI): CI = 100*(1 -alpha*2)
 _**Recommended: 0.05**_
+* n_boot: number of bootstrap samples to generate the CI. 
+* OUTPUT_type: Figure Or csv
+* percent_top_corr: How many top correlating behavioural scores shall be presented in the results. 
+_**eg.: 25 **_
+* 
