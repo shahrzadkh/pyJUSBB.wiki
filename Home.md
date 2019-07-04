@@ -1,2 +1,3 @@
 Welcome to the pyJUSBB wiki!
-This page explains how the 
+
+After running "python Functional_profiling_class_wise_GUI.py", you see the following window:
