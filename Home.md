@@ -22,12 +22,13 @@ These variables are then selected from the table and the associations are always
 * subsampling_scripts_base_dir: this is a temporary field, referring to the location of the "Mod_01_binning_shahrzad.py". 
 * gender and age column names: Here it explicitly asks for the name of the columns, from your table, referring to gender and age of participants. This is needed, as the program "Mod_01_binning_shahrzad.py" tries to generate splits of your data that are age and sex matched. (also it matches participants for SITE, if you have already given a site column name, in the optional variables). 
 * ROI_full_path: Path to a text file that contains in each line full path of the ROI, for which behavioral profiling is desired. 
-* what_to_extract: How to summarise gray matter volume of each ROI. mean or median, _choose only one option_.
+* what_to_extract: How to summarise gray matter volume of each ROI. mean or median, _**choose only one option**_.
 * num_parallel_jobs: how many jobs (ROIs) do you want to run in parallel. 
 * Image_top_DIR: this is the main imaging directory, which contains for each participant a folder with preprocessed T1-weighted MRI. The preprocessing should be done using CAT12.5.
 *Smoothing kernel FWHM: the smoothing kernel size. It is usually selected as 5, 6, 8 or even 0. for 8mm, files should be named as: s8m0wp1 pr s8mwp1 (depending on the modulation option). for 0mm, m0wp1 or mwp1. 
 * Modulation Method: choose one option.
-* Cog_list_for_profiling: This is the path to a text file, with names of the cognitive tests and behavioural measures from the "Main_Sample_info_table". _each line is a separate variable name_
+* Cog_list_for_profiling: This is the path to a text file, with names of the cognitive tests and behavioural measures from the "Main_Sample_info_table". 
+_**each line is a separate variable name**_
 * correlation_method: the choice is either: 'pearson' or 'spearman' or 'sPartial' (i.e. spearman partial) or 'linear_regression'. 
 _**Recommended: 'spearman' or 'sPartial'**_
 * alpha: the alpha value for generation of confidence interval (CI): CI = 100*(1 -alpha*2)
