@@ -26,7 +26,7 @@ These variables are then selected from the table and the associations are always
 * num_parallel_jobs: how many jobs (ROIs) do you want to run in parallel. 
 * Image_top_DIR: this is the main imaging directory, which contains for each participant a folder with preprocessed T1-weighted MRI. The preprocessing should be done using CAT12.5.
 *Smoothing kernel FWHM: the smoothing kernel size. It is usually selected as 5, 6, 8 or even 0. for 8mm, files should be named as: s8m0wp1 pr s8mwp1 (depending on the modulation option). for 0mm, m0wp1 or mwp1. 
-* Modulation Method: choose one option.
+* Modulation Method: _**choose one option**_.
 * Cog_list_for_profiling: This is the path to a text file, with names of the cognitive tests and behavioural measures from the "Main_Sample_info_table". 
 _**each line is a separate variable name**_
 * correlation_method: the choice is either: 'pearson' or 'spearman' or 'sPartial' (i.e. spearman partial) or 'linear_regression'. 
